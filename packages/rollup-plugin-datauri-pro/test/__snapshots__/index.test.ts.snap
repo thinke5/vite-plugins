@@ -1,0 +1,62 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`should support dy 1`] = `
+[
+  "async function m() {
+  const data = await import(
+    './Y29uc3QgZGF0YSA9IHsKICBhOiAxLAogIGI6IDIsCiAgYzogIuebtOaOpeegtOmXqPCfjI0iLAogIG5hbWU6ICd0ZXN0SnMnCn0KZXhwb3J0IGRlZmF1bHQgZGF0YTs_-Dt_Rj3rS.js'
+  );
+
+  return data;
+}
+m();
+",
+  "const data = {
+  a: 1,
+  b: 2,
+  c: "直接破门🌍",
+  name: 'testJs'
+};
+
+export { data as default };
+",
+]
+`;
+
+exports[`should support emoji & zh-CN 1`] = `
+"const data = {
+  a: 1,
+  b: 2,
+  c: "直接破门🌍",
+  name: 'testJs'
+};
+
+console.log('testJs data = ', data);
+"
+`;
+
+exports[`should support not options 1`] = `
+"const data = {
+  a: 1,
+  b: 2,
+  c: 3,
+  name: 'testJs'
+};
+
+console.log('testJs data = ', data);
+"
+`;
+
+exports[`should support options 1`] = `
+"var data = {a:1};
+
+console.log('testJs data = ', data);
+"
+`;
+
+exports[`should support url 1`] = `
+"const data = { a: 1, b: 2, c: 3, name: 'testJs' };
+
+console.log('testJs data = ', data);
+"
+`;
