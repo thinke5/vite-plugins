@@ -21,8 +21,10 @@
   "devDependencies": {
     "@antfu/eslint-config": "^5.3.0",
     "@tsconfig/node20": "^20.1.6",
+    "@types/node": "^24.9.2",
     "doogu": "^4.2.1",
     "eslint": "^9.35.0",
+    "eslint-plugin-format": "^1.0.2",
     "js-base64": "^3.7.8",
     "rollup": "^4.50.2",
     "vite": "^7.1.6",

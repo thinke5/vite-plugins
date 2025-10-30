@@ -1,8 +1,6 @@
-/* eslint-disable ts/ban-ts-comment */
 import type { Plugin } from 'rollup';
-// @ts-ignore
+import type { Options } from './types';
 import { URL } from 'node:url';
-import type { Options } from './types.js';
 
 /**
  * 支持导入`data-pro:text/tsx;base64,xxxxxxx`格式的dataURi
@@ -25,7 +23,7 @@ export function dataUriProPlugin(options: Options = {}): Plugin {
   };
 
   return {
-    name: 'vite-plugin-data-uri-pro',
+    name: '@thinke/rollup-plugin-data-uri-pro',
 
     resolveId(id) {
       if (!id.trimStart().startsWith(uriPrefix)) {
@@ -62,6 +60,7 @@ export function dataUriProPlugin(options: Options = {}): Plugin {
 
 function defaultFormat(format: string, data: string) {
   const isBase64 = format && /base64/i.test(format.substring(1));
+  // eslint-disable-next-line node/prefer-global/buffer
   const code = isBase64 ? Buffer.from(data, 'base64').toString('utf-8') : decodeURIComponent(data);
 
   return code;

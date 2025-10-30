@@ -2,10 +2,12 @@
   "extends": "@tsconfig/node20/tsconfig.json",
 
   "compilerOptions": {
+    "target": "ESNext",
+    "lib": ["ESNext"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
     "types": ["vite/client", "vitest/globals"],
     "declaration": false,
-    "noEmit": false,
-    "target": "esnext",
-    "lib": ["esnext"]
+    "noEmit": false
   }
 }

@@ -13,7 +13,7 @@ it('should support dy', async () => {
     ],
   });
 
-  expect((await bundle.generate({ format: 'es' })).output.map((o) => o.code)).toMatchSnapshot();
+  expect((await bundle.generate({ format: 'es' })).output.map((out: any) => out.code)).toMatchSnapshot();
   await bundle.close();
 });
 
